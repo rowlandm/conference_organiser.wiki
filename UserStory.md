@@ -1,4 +1,4 @@
-#Initial Design
+# Initial Design
 ## Planning Phase
 As a conference Organizer, I want to log in to the Conference organization system so that the system will be only authorized by the conference organizers.
    
@@ -26,8 +26,7 @@ As  a conference Organizer, I want to simplify the way of sending notification e
 | User Story                                                                                                                                                                                           	|                 	| Priority 	|
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-----------------	|----------	|
 | As a conference Organizer, I want to log in to the Conference organization system so that the system will be only authorized by the conference organizers.                                           	|  Planning Phase 	| High     	|
-| As a conference Organizer, I want to have a priority rank for each candidate for things like speakers, panellists and session chairs.    
- **[UPDATED]**                                                  	|                 	| High     	|
+| As a conference Organizer, I want to have a priority rank for each candidate for things like speakers, panellists and session chairs. *[UPDATED]**                                                  	|                 	| High     	|
 | As a conference organizer, I want to have a quick option of selecting all the mailing candidates.                                                                                                    	|                 	| Low      	|
 | As a conference organizer, I want to have Links to other websites like projects and marketing etc. **[UPDATED]**                                                                                     	|                 	| High     	|
 | As a conference organizer, I want to have a quick search option of filtering the related candidates by input keyword.                                                                                	|                 	| Low      	|
