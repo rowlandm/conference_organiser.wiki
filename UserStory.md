@@ -1,7 +1,5 @@
 # Planning Phase
 As a conference Organizer, I want to log in to the Conference organization system so that the system will be only authorized by the conference organizers.
-
-As a conference organizer, I want to have a mailing list that has all the members whom I need to contact so that I can improve the procedure of contacting without duplicated.
    
 As a conference organizer, I want to have a quick search option of filtering the related candidates by input keyword.
 
