@@ -1,3 +1,5 @@
 - [Week 4 whiteboard presentation for Semester 1 2024](https://teams.microsoft.com/l/message/19:meeting_ZjliOGM1YWYtZTcwYS00YTkwLTg3OTYtYWUxMzRiY2FjMGNi@thread.v2/1711515247516?context=%7B%22contextType%22%3A%22chat%22%7D)
 
 - [Common GitHub Command Instrucitons](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Conference%20Organiser/Technical%20Diary/GIthub%20Instruction.docx?d=we4447184fcc54d68bdbf7610ecaa799a&csf=1&web=1&e=7i1PQW)
+
+- [Key Priority Features] (https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Conference%20Organiser/Key%20priorities.docx?d=w5327cd4dfb7b4d2e82d4b019f67ef574&csf=1&web=1&e=kCieVq)
