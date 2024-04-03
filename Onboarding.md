@@ -2,4 +2,4 @@
 
 - [Common GitHub Command Instrucitons](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Conference%20Organiser/Technical%20Diary/GIthub%20Instruction.docx?d=we4447184fcc54d68bdbf7610ecaa799a&csf=1&web=1&e=7i1PQW)
 
-- [Key Priority Features] (https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Conference%20Organiser/Key%20priorities.docx?d=w5327cd4dfb7b4d2e82d4b019f67ef574&csf=1&web=1&e=kCieVq)
+- [Key Priority Features](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Conference%20Organiser/Key%20priorities.docx?d=w5327cd4dfb7b4d2e82d4b019f67ef574&csf=1&web=1&e=kCieVq)
