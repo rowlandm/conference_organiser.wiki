@@ -1,6 +1,6 @@
 - [Week 4 whiteboard presentation for Semester 1 2024](https://teams.microsoft.com/l/message/19:meeting_ZjliOGM1YWYtZTcwYS00YTkwLTg3OTYtYWUxMzRiY2FjMGNi@thread.v2/1711515247516?context=%7B%22contextType%22%3A%22chat%22%7D)
 
-- [Final presentation -conference Organizer - for Semester 1 2024 (https://wehieduau.sharepoint.com/:v:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Conference%20Organiser/Final%20Presentation%20-%20Conference%20Organiser%20-%20Semester%201%202024.mp4?csf=1&web=1&e=n3urCL&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+- [Final presentation -conference Organizer - for Semester 1 2024](https://wehieduau.sharepoint.com/:v:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Conference%20Organiser/Final%20Presentation%20-%20Conference%20Organiser%20-%20Semester%201%202024.mp4?csf=1&web=1&e=n3urCL&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 - [Common GitHub Command Instrucitons](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Conference%20Organiser/Technical%20Diary/GIthub%20Instruction.docx?d=we4447184fcc54d68bdbf7610ecaa799a&csf=1&web=1&e=7i1PQW)
 
